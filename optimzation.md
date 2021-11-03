@@ -1,0 +1,1 @@
+it's quicker to read tf-idf results from csv than from cache -- but perhaps top counts should be cached 
